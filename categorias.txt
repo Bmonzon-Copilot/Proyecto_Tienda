@@ -1,0 +1,4 @@
+C01:Alimento
+C02:Lacteos
+C03:Bebidas
+C04:Electrodomesticos

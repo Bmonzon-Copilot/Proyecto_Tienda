@@ -1,0 +1,3 @@
+E01:Juan Rodriguez:14 calle zona 10:32109458:juanito@gmail.com:Cajero
+E02:Daniel:San marcos:45789563:dannn@gmail.com:Encargado de Compras
+E03:Pedro Sma:San juan:78561289:pedrit@gmail.com:Encargado de ventas
